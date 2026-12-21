@@ -102,10 +102,6 @@ The application provides workout summaries, exercise-wise comparisons, consisten
 
 **Sakshi Yadav**
 
-GitHub: [Your GitHub Profile](https://github.com/)
-
-LinkedIn: [Your LinkedIn Profile](https://linkedin.com/)
-
 ## 📌 Note
 
 This project is developed for fitness tracking and educational purposes. Workout predictions are estimates and are not guaranteed outcomes.
